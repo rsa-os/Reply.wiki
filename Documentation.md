@@ -62,4 +62,13 @@ YourRemote.Connect((shared_action) => {
 })
 ```
 
+It is also your duty to initialize client default state upon the join of the player.
+
+```ts
+AsyncFunction.CallServerAsync().then((state) => {
+    ClientStore.Dispatch({ type: "RefreshShared", state: v });
+    //Register to the shared action dispatched event
+})
+```
+
 _(This is the **current documentation** for Reply, I may add more details in the future.)_
