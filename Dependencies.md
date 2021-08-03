@@ -20,4 +20,4 @@ Being used in: _None. However, it is almost inevitable to utilize it as your com
 
 Great way to register listeneners.
 
-Being used in: _Rodux.Store_
+Being used in: _Rokux.Store_
